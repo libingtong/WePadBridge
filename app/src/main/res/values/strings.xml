@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">WePadBridge</string>
+    <string name="xposed_desc">一键为企业微信解锁“平板模式”，让同一帐号在手机 + 平板/另一台手机上同时在线</string>
+    <string name="about_module">This module is made by YukiHookAPI. \nLearn more https://github.com/HighCapable/YuKiHookAPI</string>
+    <string name="about_module_extension">This Xposed Module is powered by KavaRef.\nLearn more https://github.com/HighCapable/KavaRef</string>
+</resources>

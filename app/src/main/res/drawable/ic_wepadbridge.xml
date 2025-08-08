@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M54,54m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0" />
+    
+    <!-- Tablet icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,25h48c3.31,0 6,2.69 6,6v40c0,3.31 -2.69,6 -6,6H30c-3.31,0 -6,-2.69 -6,-6V31c0,-3.31 2.69,-6 6,-6z"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF" />
+    
+    <!-- Screen -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M32,30h44v36H32z" />
+    
+    <!-- Bridge/Connection icon -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M45,40h18v4H45z" />
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M60,38l4,4l-4,4v-2h-12v-4h12v-2z" />
+    
+    <!-- WeChat Work 'W' symbol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,35l2,8l2,-8h3l2,8l2,-8h2l-3,12h-3l-2,-7l-2,7h-3l-3,-12h3z" />
+</vector>
