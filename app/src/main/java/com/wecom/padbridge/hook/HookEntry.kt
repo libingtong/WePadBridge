@@ -51,6 +51,16 @@ class HookEntry : IYukiHookXposedInit {
                         result = true
                     }
                 }
+                
+                // Hook WeworkServiceImpl类的isAndroidPadNew方法
+                injectMember {
+                    method {
+                        name = "isAndroidPadNew"
+                    }
+                    afterHook {
+                        result = true
+                    }
+                }
             }
             
             YLog.debug(msg = "WePadBridge hooks applied successfully")

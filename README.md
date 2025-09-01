@@ -42,6 +42,7 @@ Once activated, WeChat Work will automatically display the tablet interface with
 ### Hooked Methods
 - `getDeviceTypeFromLocal()` - Device type detection
 - `isAndroidPad()` - Tablet mode verification
+- `isAndroidPadNew()` - New tablet mode verification for WeChat Work 5.0+
 
 ### Supported Classes
 - Application class tablet detection
@@ -56,9 +57,9 @@ Once activated, WeChat Work will automatically display the tablet interface with
 
 | Android Version | WeChat Work | Status |
 |----------------|-------------|--------|
-| 5.0 - 6.0      | 4.0.0+     | ✅ Tested |
-| 7.0 - 10.0     | 4.0.0+     | ✅ Tested |
-| 11.0 - 14.0    | 4.0.0+     | ✅ Tested |
+| 5.0 - 6.0      | 4.0.0 - 5.0.0+     | ✅ Tested |
+| 7.0 - 10.0     | 4.0.0 - 5.0.0+     | ✅ Tested |
+| 11.0 - 14.0    | 4.0.0 - 5.0.0+     | ✅ Tested |
 
 ## 🐛 Troubleshooting
 
